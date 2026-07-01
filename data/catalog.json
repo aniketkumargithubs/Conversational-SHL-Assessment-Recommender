@@ -1,0 +1,220 @@
+[
+  {
+    "name": "SHL Occupational Personality Questionnaire (OPQ)",
+    "url": "https://www.shl.com/products/assessments/personality-assessment/shl-occupational-personality-questionnaire-opq/",
+    "test_type": "P",
+    "category": "personality",
+    "summary": "Occupational personality assessment for role fit, leadership potential, stakeholder effectiveness, and long-term development.",
+    "description": "SHL states that OPQ measures working preferences, supports role fit and future performance decisions, and can be reused across hiring, development, and high-potential programs. The page notes a 20 minute duration and availability in 37 languages.",
+    "keywords": [
+      "personality",
+      "role fit",
+      "leadership",
+      "stakeholder",
+      "communication",
+      "manager",
+      "development",
+      "potential",
+      "behavior",
+      "working preferences"
+    ]
+  },
+  {
+    "name": "SHL Motivation Questionnaire (MQ)",
+    "url": "https://www.shl.com/products/assessments/personality-assessment/shl-motivation-questionnaire-mq/",
+    "test_type": "P",
+    "category": "personality",
+    "summary": "Motivation-focused assessment for understanding what energizes people at work.",
+    "description": "MQ is positioned by SHL as a motivation assessment that helps explain what drives engagement, commitment, and satisfaction at work.",
+    "keywords": [
+      "motivation",
+      "engagement",
+      "culture",
+      "fit",
+      "retention",
+      "employee experience",
+      "drivers",
+      "personality"
+    ]
+  },
+  {
+    "name": "SHL Global Skills Assessment (GSA)",
+    "url": "https://www.shl.com/products/assessments/behavioral-assessments/global-skills-assessment-gsa/",
+    "test_type": "B",
+    "category": "behavioral",
+    "summary": "Behavioral assessment built on SHL's Universal Competency Framework with broad workforce and hiring use cases.",
+    "description": "SHL describes GSA as measuring 96 skills in the Universal Competency Framework in around 15 minutes. It is positioned for hiring, onboarding, mobility, and workforce development with reporting for individuals and groups.",
+    "keywords": [
+      "behavior",
+      "skills",
+      "workforce",
+      "stakeholder",
+      "communication",
+      "competency",
+      "manager",
+      "development",
+      "hiring",
+      "onboarding"
+    ]
+  },
+  {
+    "name": "Situation Judgement Tests (SJT)",
+    "url": "https://www.shl.com/products/assessments/behavioral-assessments/situation-judgement-tests-sjt/",
+    "test_type": "B",
+    "category": "behavioral",
+    "summary": "Scenario-based assessment for workplace judgment, decision-making, and role-relevant behavior.",
+    "description": "SHL markets SJTs as scenario-driven assessments that capture how candidates are likely to respond to real work situations, making them useful for customer-facing, supervisory, and stakeholder-heavy roles.",
+    "keywords": [
+      "judgment",
+      "decision making",
+      "behavior",
+      "customer service",
+      "stakeholder",
+      "manager",
+      "situational",
+      "workplace scenarios"
+    ]
+  },
+  {
+    "name": "Realistic Job and Culture Previews (RJP)",
+    "url": "https://www.shl.com/products/assessments/behavioral-assessments/realistic-job-and-culture-previews-rjp/",
+    "test_type": "B",
+    "category": "behavioral",
+    "summary": "Preview-style assessment content for job fit, candidate expectations, and culture alignment.",
+    "description": "SHL positions RJP as a way to align candidate expectations with job and culture realities before hire.",
+    "keywords": [
+      "culture",
+      "job preview",
+      "job fit",
+      "expectations",
+      "behavior",
+      "candidate experience"
+    ]
+  },
+  {
+    "name": "Cognitive Assessments",
+    "url": "https://www.shl.com/products/assessments/cognitive-assessments/",
+    "test_type": "C",
+    "category": "cognitive",
+    "summary": "Ability assessments for problem solving, learning speed, and general cognitive capability.",
+    "description": "The SHL cognitive assessments category covers tests used to measure capability areas such as reasoning, problem solving, and learning agility.",
+    "keywords": [
+      "cognitive",
+      "reasoning",
+      "problem solving",
+      "numerical",
+      "verbal",
+      "analytical",
+      "learning agility"
+    ]
+  },
+  {
+    "name": "SHL Coding Skills Assessment and Simulations",
+    "url": "https://www.shl.com/products/assessments/skills-and-simulations/coding-simulations/",
+    "test_type": "S",
+    "category": "skills",
+    "summary": "Coding simulations for software engineering roles across 50+ coding languages.",
+    "description": "SHL says this assessment family evaluates software engineering skills in 50+ coding languages and supports full stack, front-end, and data engineering hiring. The page emphasizes scored code logic, code stubs, and faster shortlisting.",
+    "keywords": [
+      "java",
+      "python",
+      "javascript",
+      "coding",
+      "software engineer",
+      "developer",
+      "full stack",
+      "front end",
+      "backend",
+      "data engineering",
+      "programming"
+    ]
+  },
+  {
+    "name": "Fast, Simple Technical Skill Assessment",
+    "url": "https://www.shl.com/products/assessments/skills-and-simulations/technical-skills/",
+    "test_type": "S",
+    "category": "skills",
+    "summary": "Technical knowledge assessment for 200+ concepts in cloud, devops, data, full-stack, and database work.",
+    "description": "SHL positions this assessment family as a sub-15 minute technical screening option spanning 200+ concepts. The page explicitly mentions cloud engineering, data engineering, devops, data science, machine learning, HTML/CSS, JavaScript, AngularJS, MySQL, PHP, SQL Server, and PL/SQL.",
+    "keywords": [
+      "technical",
+      "java",
+      "cloud",
+      "devops",
+      "data science",
+      "machine learning",
+      "sql",
+      "mysql",
+      "pl/sql",
+      "backend",
+      "frontend",
+      "database",
+      "engineering"
+    ]
+  },
+  {
+    "name": "SVAR",
+    "url": "https://www.shl.com/products/assessments/skills-and-simulations/language-evaluation/svar/",
+    "test_type": "S",
+    "category": "language",
+    "summary": "Language evaluation for spoken communication and customer-facing language proficiency.",
+    "description": "SVAR is SHL's language evaluation offering and is relevant when spoken communication or multilingual customer support is a hiring constraint.",
+    "keywords": [
+      "language",
+      "spoken english",
+      "spoken communication",
+      "customer support",
+      "call center",
+      "proficiency",
+      "verbal fluency"
+    ]
+  },
+  {
+    "name": "Call Center Simulations",
+    "url": "https://www.shl.com/products/assessments/skills-and-simulations/call-center-simulations/",
+    "test_type": "S",
+    "category": "skills",
+    "summary": "Simulation-based assessment content for customer service and call center work.",
+    "description": "SHL presents this family as a simulation option for contact center and customer support roles where service behavior matters.",
+    "keywords": [
+      "call center",
+      "customer service",
+      "contact center",
+      "support",
+      "service",
+      "simulation"
+    ]
+  },
+  {
+    "name": "Business Skills",
+    "url": "https://www.shl.com/products/assessments/skills-and-simulations/business-skills/",
+    "test_type": "S",
+    "category": "skills",
+    "summary": "Business skill assessments for workplace productivity and common office-oriented capabilities.",
+    "description": "SHL groups business-oriented skill screens under this category for practical workplace skill evaluation.",
+    "keywords": [
+      "business skills",
+      "office",
+      "productivity",
+      "communication",
+      "analysis",
+      "workplace skills"
+    ]
+  },
+  {
+    "name": "Assessment and Development Centers",
+    "url": "https://www.shl.com/products/assessments/assessment-and-development-centers/",
+    "test_type": "A",
+    "category": "assessment_center",
+    "summary": "Deeper multi-method assessment option for leadership, development, and higher-stakes talent decisions.",
+    "description": "SHL positions assessment and development centers for richer, higher-touch talent decisions across hiring and development.",
+    "keywords": [
+      "leadership",
+      "manager",
+      "development",
+      "high potential",
+      "assessment center",
+      "promotion"
+    ]
+  }
+]
